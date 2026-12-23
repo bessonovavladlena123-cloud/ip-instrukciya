@@ -6,75 +6,87 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1418);--ink:light-dark(#21161c,#f6edf1);--mut:light-dark(#6d5d66,#b9a6b0);--line:light-dark(#e8dfe3,#43333c);--soft:light-dark(#fbeef3,#34202a);--acc:light-dark(#b01c54,#ff8db5);--btn:#b01c54;--ok:light-dark(#1b7a4b,#6fd6a0)}
+:root{color-scheme:light dark;--bg:light-dark(#e6e3f6,#16132b);--card:light-dark(#fff,#221e3f);--ink:light-dark(#211d3b,#f1effb);--mut:light-dark(#625d80,#b4aed3);--line:light-dark(#dcd8ef,#3b3563);--soft:light-dark(#f1effb,#2d2850);--acc:light-dark(#5146c9,#b1a8ff);--btn:#5b50d6;--side:#25214f;--warn:light-dark(#fff1cf,#43371a);--ok:#7fe0ae}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Golos Text",system-ui,Arial,sans-serif;overflow-x:clip}
 a{color:var(--acc);text-underline-offset:3px}
 button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;max-width:1080px;margin:auto;padding:32px 20px 72px}
-nav{position:sticky;top:24px;align-self:start;font-size:15px}
-nav p{margin:20px 0 4px;color:var(--mut);font-size:14px}
-nav a{display:flex;gap:8px;justify-content:space-between;padding:8px 12px;border-radius:8px;color:inherit;text-decoration:none}
-nav a:hover{background:var(--soft)}
-nav a[aria-current]{background:var(--soft);font-weight:600}
-nav a.done::after{content:"✓";color:var(--ok);font-weight:700}
-nav .home{font-weight:700;font-size:18px}
-#jump{display:none;width:100%;min-height:48px;font:inherit;font-size:16px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
-article{max-width:680px}
-h1{font-size:clamp(30px,5vw,44px);line-height:1.08;margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
-h2{font-size:21px;line-height:1.25;margin:34px 0 10px}
-.lead{font-size:18px;color:var(--mut);margin:0 0 24px}
-ol{list-style:none;padding:0;margin:20px 0;counter-reset:n}
-ol>li{counter-increment:n;position:relative;padding:0 0 20px 48px}
-ol>li::before{content:counter(n);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--acc);font-weight:600;display:grid;place-items:center}
-ol>li:not(:last-child)::after{content:"";position:absolute;left:15.5px;top:34px;bottom:4px;width:1px;background:var(--line)}
-.k{display:inline-block;padding:0 8px;border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;font-weight:500;font-size:.92em;line-height:1.55}
-.go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:0;border-radius:10px;background:var(--btn);color:#fff;font-weight:600;text-decoration:none}
-.note{background:var(--soft);border-radius:12px;padding:14px 18px;margin:20px 0}
-details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16px}details p{margin:0 0 10px}
-.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-.seg button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:none}
+:focus-visible{outline:3px solid #9a90ff;outline-offset:2px}
+.wrap{display:grid;grid-template-columns:248px minmax(0,1fr)}
+nav{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--side);color:#e9e6fb;padding:20px 14px;font-size:14px}
+nav p{margin:18px 10px 4px;color:#a7a0d6;font-size:13px}
+nav a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+nav a svg{flex:none;width:17px;height:17px;opacity:.75}
+nav a:hover{background:#37317090}
+nav a[aria-current]{background:var(--btn);color:#fff;font-weight:600}nav a[aria-current] svg{opacity:1}
+nav a.done::after{content:"✓";margin-left:auto;color:var(--ok);font-weight:700}
+nav .home{font-weight:700;font-size:16px}
+svg{stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#jump{display:none;width:100%;min-height:44px;font:inherit;font-size:16px;padding:0 12px;border:0;border-radius:10px;background:#37316f;color:#fff}
+main{width:100%;max-width:800px;margin:0 auto;padding:32px 24px 56px}
+article{background:var(--card);border-radius:18px;padding:28px 32px;box-shadow:0 8px 28px #2a236014}
+h1{font-size:clamp(23px,3.4vw,29px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:17px;line-height:1.3;margin:24px 0 10px}
+.lead{color:var(--mut);margin:0 0 18px}
+ol{list-style:none;padding:0;margin:16px 0;counter-reset:n;display:grid;gap:8px}
+ol>li{counter-increment:n;position:relative;padding:10px 14px 10px 50px;background:var(--soft);border-radius:12px}
+ol>li::before{content:counter(n);position:absolute;left:13px;top:9px;width:25px;height:25px;border-radius:50%;background:var(--btn);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center}
+article ul{padding-left:20px}
+.k{display:inline-block;padding:0 7px;background:var(--card);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;font-weight:500;font-size:.93em}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:0;border-radius:11px;background:var(--btn);color:#fff;font-weight:600;text-decoration:none}
+.go:hover{background:#483ebd}
+.note{background:var(--warn);border-radius:12px;padding:12px 16px;margin:16px 0}
+details{border:1px solid var(--line);border-radius:12px;margin-top:8px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;padding:11px 16px;font-weight:500}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--acc);font-size:20px;line-height:1.1}details[open] summary::after{content:"−"}
+details>div{padding:0 16px 12px}details p{margin:0 0 8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.seg button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.seg button:hover{border-color:var(--acc)}
 .seg button[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff;font-weight:600}
-.lab{align-self:center;flex:0 0 132px;color:var(--mut);font-size:15px}
-.where{display:grid;gap:10px;margin:16px 0 32px}
-.where a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:64px;padding:12px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:inherit}
-.where a:hover{border-color:var(--acc);background:var(--soft)}
-.where b{display:block;font-weight:600}.where small{font-size:15px;color:var(--mut)}.where i{font-style:normal;color:var(--acc);font-size:22px}
-.road{display:grid;grid-template-columns:5fr 3fr;gap:12px;margin:28px 0 36px}
-.road>div{background:var(--soft);border-radius:16px;padding:16px 12px}
-.road h2{margin:0 6px 14px;font-size:17px}
+.lab{align-self:center;flex:0 0 124px;color:var(--mut);font-size:14px}
+#p-start{background:none;box-shadow:none;padding:0}
+.hero{background:var(--side);color:#fff;border-radius:18px;padding:28px 32px 24px}.hero .lead{color:#c6c0ec}
+.road{display:grid;grid-template-columns:5fr 3fr;gap:10px}
+.road>div{background:#37316f;border-radius:14px;padding:12px 8px 14px}
+.road h2{margin:0 8px 12px;font-size:14px;color:#c6c0ec;font-weight:500}
 .road ul{list-style:none;display:flex;margin:0;padding:0}
-.road li{flex:1}.road li a{display:block;text-align:center;font-size:14px;line-height:1.25;color:inherit;text-decoration:none}
-.road svg{display:block;width:44px;height:44px;margin:0 auto 8px;padding:10px;border-radius:50%;background:var(--bg);stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
-.cards button{text-align:left;padding:18px 16px;border:2px solid var(--line);border-radius:14px;background:none}
-.cards button[aria-pressed=true]{border-color:var(--acc);background:var(--soft)}
-.cards b,.cards strong,.cards span{display:block}.cards strong{font-size:28px;line-height:1.1;margin:12px 0 4px}.cards span{font-size:15px;color:var(--mut)}
-.next{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:32px}
-.foot{font-size:14px;color:var(--mut);margin-top:40px}
-.st{margin:0}.st dt{font-weight:600;margin-top:14px}.st dd{margin:0}
+.road li{flex:1}.road li a{display:block;text-align:center;font-size:13px;line-height:1.25;color:inherit;text-decoration:none}
+.road svg{display:block;width:42px;height:42px;margin:0 auto 6px;padding:10px;border-radius:13px;background:#fff;color:#5146c9}
+.road a:hover svg{background:#ffd76a}
+.box{background:var(--card);border-radius:18px;padding:20px 24px;margin-top:14px;box-shadow:0 8px 28px #2a236014}.box h2{margin-top:0}.box p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.where{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.where a{display:flex;gap:14px;align-items:center;padding:14px;background:var(--soft);border:1px solid transparent;border-radius:14px;text-decoration:none;color:inherit}
+.where a:hover{border-color:var(--acc)}
+.where svg{flex:none;width:42px;height:42px;padding:10px;border-radius:13px;background:var(--btn);color:#fff}
+.where b{display:block;font-weight:600}.where small{display:block;font-size:13.5px;line-height:1.35;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.cards button{text-align:left;padding:14px;border:2px solid transparent;border-radius:14px;background:var(--soft);align-self:stretch;display:flex;flex-direction:column}
+.cards button:hover{border-color:var(--line)}.cards button[aria-pressed=true]{border-color:var(--btn);background:var(--card)}
+.cards strong{font-size:22px;line-height:1.1;margin:8px 0 4px;color:var(--acc)}.cards span{font-size:13.5px;line-height:1.35;color:var(--mut)}
+.next{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:18px}.next:empty{display:none}
+.foot{font-size:13px;color:var(--mut);margin-top:20px}
+.st{margin:0}.st dt{font-weight:600;margin-top:12px}.st dd{margin:0;color:var(--mut)}
 [hidden]{display:none!important}
-@media(max-width:820px){.wrap{display:block;padding-top:16px}nav{position:static;margin-bottom:28px}nav a,nav p{display:none}#jump{display:block}}
-@media(max-width:560px){.road,.cards{grid-template-columns:minmax(0,1fr)}.road li a{font-size:13px}.lab{flex-basis:100%}}
+@media(max-width:820px){.wrap{display:block}nav{height:auto;padding:10px 16px;z-index:2}#menu{display:none}#jump{display:block}main{padding:16px 16px 40px}}
+@media(max-width:620px){.road,.where{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}article,.hero{padding:20px 18px}.box{padding:18px}.lab{flex-basis:100%}.road>div{padding-inline:2px}.road li a{font-size:12px;letter-spacing:-.02em}}
 </style></head><body>
 <div class="wrap">
 <nav aria-label="Разделы"><select id="jump" aria-label="Перейти к разделу"></select><div id="menu"></div></nav>
 <main>
 
-<article id="p-start"><h1>ИП и документы</h1>
+<article id="p-start"><div class="hero"><h1>ИП и документы</h1>
 <p class="lead">Подключиться нужно один раз. Потом каждый месяц отправляете готовые документы из задачи.</p>
-<h2>Какой у вас компьютер?</h2><div class="seg" data-pick="os"></div><p>Покажем шаги для него. Выбор можно поменять в любой момент.</p>
-<h2>Где вы сейчас?</h2>
+<div class="road" id="road"></div></div>
+<div class="box"><h2>Где вы сейчас?</h2>
 <div class="where">
-<a href="#ip"><span><b>ИП ещё нет</b><small>Начните с регистрации, даже если вы самозанятый</small></span><i>→</i></a>
-<a href="#podpis"><span><b>ИП есть, подписи нет</b><small>Закажите электронную подпись</small></span><i>→</i></a>
-<a href="#servis"><span><b>ИП и подпись есть</b><small>Выберите сервис и настройте компьютер</small></span><i>→</i></a>
-<a href="#dokumenty"><span><b>Всё уже подключено</b><small>Отправьте документы за месяц</small></span><i>→</i></a>
-</div>
-<div class="road" id="road"></div>
+<a href="#ip"><svg viewBox="0 0 24 24" data-i="ip" aria-hidden="true"></svg><span><b>ИП ещё нет</b><small>Начните с регистрации</small></span></a>
+<a href="#podpis"><svg viewBox="0 0 24 24" data-i="podpis" aria-hidden="true"></svg><span><b>ИП есть, подписи нет</b><small>Закажите электронную подпись</small></span></a>
+<a href="#servis"><svg viewBox="0 0 24 24" data-i="kompyuter" aria-hidden="true"></svg><span><b>ИП и подпись есть</b><small>Выберите сервис и настройте компьютер</small></span></a>
+<a href="#dokumenty"><svg viewBox="0 0 24 24" data-i="otpravka" aria-hidden="true"></svg><span><b>Всё уже подключено</b><small>Отправьте документы за месяц</small></span></a>
+</div></div>
+<div class="box"><h2>Какой у вас компьютер?</h2><div class="seg" data-pick="os"></div><p>Покажем шаги для него. Выбор можно поменять в любой момент.</p></div>
 </article>
 
 <article id="p-ip"><h1>Откройте ИП</h1><p class="lead">Проще всего через свой банк: он отправит документы в налоговую.</p>
@@ -103,7 +115,7 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 </ol>
 <details><summary>Что входит в комплект?</summary><div><p>Токен, выпуск подписи на встрече без визита в налоговую, срок 15 месяцев и бесплатное онлайн-продление. По ответу поддержки от 8 ноября 2026 года, лицензия КриптоПро уже встроена.</p><p><a href="https://www.tbank.ru/business/help/solutions/signature/get/tinkoff/">Справка Т-Банка</a></p></div></details></div>
 <div data-way="bank"><p>Напишите в поддержку своего банка:</p>
-<div class="note" id="ask">Я зарегистрировал(а) ИП и хочу подписывать счета и акты в стороннем ЭДО. Можно ли получить через вас КЭП ИП на токене? Кто её выпускает, нужен ли визит в ФНС или офис? Какой токен и разъём? Какова полная стоимость, входит ли лицензия КриптоПро? Подойдёт ли комплект для моего компьютера и для Диадока, СБИС или СберКорус?</div>
+<div class="note" id="ask">Я зарегистрировал(а) ИП и хочу подписывать счета и акты в стороннем ЭДО. Можно ли получить через вас КЭП ИП на токене? Кто её выпускает, нужен ли визит в ФНС или офис? Какой токен и разъём? Какова полная стоимость, входит ли лицензия КриптоПро? Подойдёт ли комплект для моего компьютера и для Диадока, СБИС, СберКорус или Точки?</div>
 <div class="seg"><button id="copy">Скопировать вопрос</button></div>
 <details><summary>Справки банков</summary><div><p>Сбер: <a href="https://sberbusiness.live/publications/elektronnaya-podpis-dlya-ip">подпись для ИП</a>, <a href="https://sber-portal.esphere.ru/">заявка без счёта в Сбере</a> (только с Windows)</p><p><a href="https://alfabank.ru/help/t/corp/alfaforbusiness/sposobi-podpisaniya/kep-na-tokene/kak-podklyuchit-podpis-kep-v-internet-banke/">Альфа-Банк</a>, <a href="https://www.vtb.ru/articles/ehlektronnaya-podpis/kak-ustanovit-elektronnuy-podpis/">ВТБ</a>, <a href="https://tochka.com/questions/kak-dobavit-podpis-na-tokene-dlya-raboty-v-buhgalterii/">Точка</a></p></div></details></div>
 <div data-way="fns"><ol>
@@ -117,13 +129,13 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 <details><summary>Подпись уже есть. Нужна новая?</summary><div><p>Нет, если это КЭП вашего ИП и срок не истёк. Подпись из одного банка можно использовать в стороннем сервисе. Но подпись, которой банк оформлял заявку на ИП, может не подойти: спросите, выдана ли вам КЭП на токене.</p></div></details>
 </article>
 
-<article id="p-servis"><h1>Выберите сервис для документов</h1><p class="lead">Нужен один из трёх. Проще всего Диадок: заказчик принимает документы в нём.</p>
+<article id="p-servis"><h1>Выберите сервис для документов</h1><p class="lead">Нужен только один. Проще всего Диадок: заказчик принимает документы в нём.</p>
 <div class="cards" id="cards"></div>
 <p>Два документа в месяц: это 24 в год. Возьмите запас на исправления и договоры.</p>
 <div class="note">До оплаты проверьте, нет ли у вас уже пакета от банка.</div>
-<details><summary>Нужен ли счёт в определённом банке?</summary><div><p>Нет. Сервис передаёт документы, а деньги приходят в ваш банк.</p></div></details>
-<details><summary>Можно ли выбрать не Диадок?</summary><div><p>Да. СБИС и СберКорус передают документы в Диадок, это называется роуминг. До оплаты проверьте, что он входит в тариф.</p></div></details>
-<details><summary>Подробнее о ценах</summary><div><p>Цены проверены 8 и 9 ноября 2026 года, сверьте перед оплатой.</p><p>Диадок: <a href="https://kontur.ru/start/diadoc">«Минимальный 50»</a>, покупка не чаще раза в год.</p><p>СБИС: <a href="https://saby.ru/edo/tariffs">«Обмен с контрагентами»</a>, цена для Москвы, в регионах другая.</p><p>СберКорус: «Пакет ЭДО 25» есть в <a href="https://esphere.ru/upload/docs/dogovor_oferta_na_edo_edi.pdf">оферте</a>, пункт 3.3.5. Если его нет в кабинете, запросите у менеджера. На сайте также есть 300 документов за 2 700 ₽ без НДС.</p></div></details>
+<details><summary>Нужен ли счёт в определённом банке?</summary><div><p>Для Диадока, СБИС и СберКорус нет: деньги приходят в ваш банк, а сервис только передаёт документы. Сервис Точки работает только со счётом в Точка Банке.</p></div></details>
+<details><summary>Можно ли выбрать не Диадок?</summary><div><p>Да. СБИС, СберКорус и Точка передают документы в Диадок, это называется роуминг. До оплаты проверьте, что он входит в тариф.</p></div></details>
+<details><summary>Подробнее о ценах</summary><div><p>Цены проверены 8 и 9 ноября 2026 года, сверьте перед оплатой.</p><p>Диадок: <a href="https://kontur.ru/start/diadoc">«Минимальный 50»</a>, покупка не чаще раза в год.</p><p>СБИС: <a href="https://saby.ru/edo/tariffs">«Обмен с контрагентами»</a>, цена для Москвы, в регионах другая.</p><p>СберКорус: «Пакет ЭДО 25» есть в <a href="https://esphere.ru/upload/docs/dogovor_oferta_na_edo_edi.pdf">оферте</a>, пункт 3.3.5. Если его нет в кабинете, запросите у менеджера. На сайте также есть 300 документов за 2 700 ₽ без НДС.</p><p>Точка: <a href="https://tochka.com/document-flow/">«Продвинутый»</a>, цена на 23 декабря. Бесплатный «Базовый» не подойдёт: он не отправляет документы в другие сервисы.</p></div></details>
 </article>
 
 <article id="p-kompyuter"><h1>Настройте компьютер</h1><p class="lead">Один раз. Сервис сам проверит, чего не хватает, и предложит установить.</p>
@@ -132,11 +144,12 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 <li>Вставьте токен в компьютер.</li>
 <li data-svc="diadoc">Откройте <a href="https://install.kontur.ru/">мастер Контура</a><span data-os="mac"> в Chrome</span>. Выберите <span class="k">Диадок</span>, затем <span class="k">Проверить для…</span> и <span class="k">Настроить компьютер</span></li>
 <li data-svc="sbis">Откройте <a href="https://online.saby.ru/reg/">мастер Saby</a> и пройдите проверку. Установите то, что он предложит, и нажмите <span class="k">Перезагрузить</span></li>
+<li data-svc="tochka">Установите <b>КриптоПро CSP 5.0 R3</b>. В интернет-банке Точки откройте <span class="k">Документооборот</span> → <span class="k">Электронная подпись</span> → <span class="k">Добавить подпись</span> и установите то, что предложит сервис.</li>
 <li data-svc="korus">Откройте <a href="https://check.esphere.ru/">проверку рабочего места</a> и установите то, что она предложит. Выберите сертификат, нажмите <span class="k">Установить</span>, затем <span class="k">Подписать</span></li>
 <li><span data-os="win">Если Windows спросит пароль администратора, введите пароль компьютера, а не PIN токена.</span><span data-os="mac">Если macOS спросит пароль, введите пароль от компьютера, а не PIN токена.</span></li>
 <li>Перезапустите браузер и повторите проверку. В списке должны появиться ваши ФИО и ИНН.</li>
 </ol>
-<details data-os="mac"><summary>Моей версии macOS нет в списке</summary><div><p>Отправьте поддержке сервиса версию macOS, чип и модель токена. Попросите ссылки на подходящие программы. Если Mac не поддерживается, понадобится другой компьютер.</p><p data-svc="diadoc">В ноябре список Диадока заканчивался на macOS 14. Для 15 и новее сначала спросите поддержку. <a href="https://support.kontur.ru/diadoc/50567-texnicheskie_trebovaniya">Требования</a>, <a href="https://support.kontur.ru/ca/38749-nachalo_raboty_na_macos">справка для Mac</a></p><p data-svc="sbis"><a href="https://saby.ru/help/ep/workplace">Ручная настройка Saby</a></p><p data-svc="korus"><a href="https://esphere.ru/support/">Поддержка СберКорус</a></p></div></details>
+<details data-os="mac"><summary>Моей версии macOS нет в списке</summary><div><p>Отправьте поддержке сервиса версию macOS, чип и модель токена. Попросите ссылки на подходящие программы. Если Mac не поддерживается, понадобится другой компьютер.</p><p data-svc="diadoc">В ноябре список Диадока заканчивался на macOS 14. Для 15 и новее сначала спросите поддержку. <a href="https://support.kontur.ru/diadoc/50567-texnicheskie_trebovaniya">Требования</a>, <a href="https://support.kontur.ru/ca/38749-nachalo_raboty_na_macos">справка для Mac</a></p><p data-svc="sbis"><a href="https://saby.ru/help/ep/workplace">Ручная настройка Saby</a></p><p data-svc="tochka">Точка предупреждает, что на Mac настройка сложнее. Напишите в чат банка. <a href="https://tochka.com/questions/kak-nachat-rabotu-s-novym-sertifikatom-v-edo-ot-tochka-bank/">Справка</a></p><p data-svc="korus"><a href="https://esphere.ru/support/">Поддержка СберКорус</a></p></div></details>
 <details><summary>Подпись не появилась в списке</summary><div><p data-os="win">Откройте «КриптоПро CSP» → «Сервис» → «Просмотреть сертификаты в контейнере» → «Обзор». Выберите свою подпись → «ОК» → «Далее» → «Установить».</p><p data-os="mac">Откройте «Инструменты КриптоПро» → «Контейнеры» → своя подпись → «Установить сертификат». <a href="https://support.kontur.ru/ca/38747-ustanovka_uzhe_vypushhennogo_sertifikata_na_macos">Справка</a></p></div></details>
 <details><summary>КриптоПро просит лицензию</summary><div><p>Не покупайте сразу: она может быть уже встроена в подпись. <a href="#licenziya">Как проверить</a></p></div></details>
 </article>
@@ -167,14 +180,22 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 <li>Откройте <span class="k">Контрагенты</span> → <span class="k">Добавить</span>, введите ИНН и выберите сервис заказчика. Для Диадока это «СКБ Контур».</li>
 <li>Нажмите <span class="k">Отправить приглашение</span> и напишите об этом своему менеджеру или бухгалтерии.</li>
 </ol>
+<div class="note" data-svc="tochka">До оплаты спросите в чате банка: «Можно ли загрузить готовый УПД в формате XML и отправить его в Диадок?» На сайте Точки ответа нет.</div>
+<ol data-svc="tochka">
+<li>Войдите в интернет-банк Точки и откройте <span class="k">Документооборот</span>. Без счёта в Точка Банке сервис не работает.</li>
+<li>Нажмите <span class="k">Тарифы</span> → <span class="k">Продвинутый</span> и выберите пакет на 300 документов.</li>
+<li>Откройте <span class="k">Сервис</span> → <span class="k">Контрагенты</span> → <span class="k">Добавить контрагента</span></li>
+<li>Заполните реквизиты заказчика из договора и нажмите <span class="k">Сохранить</span>. Приглашение уйдёт само.</li>
+<li>Напишите своему менеджеру или бухгалтерии ФИО и ИНН своего ИП и что вы работаете через Точку.</li>
+</ol>
 <div class="note">Готово, когда приглашение принято и заказчик виден в списке. Если юрлиц несколько, добавьте каждое.</div>
 <details><summary>Нашлось несколько ящиков с одним ИНН</summary><div><p>Не выбирайте наугад. Попросите у бухгалтерии идентификатор нужного ящика.</p></div></details>
-<details><summary>Справка сервиса</summary><div><p data-svc="diadoc"><a href="https://www.diadoc.ru/docs/faq/faq-189">Подключение</a>, <a href="https://www.diadoc.ru/docs/faq/faq-192">приглашение</a>, <a href="https://support.kontur.ru/diadoc/40461-kontragenty_v_rouminge">роуминг</a></p><p data-svc="sbis"><a href="https://saby.ru/help/ep/kep/reg">Подпись</a>, <a href="https://saby.ru/help/edo/start/switch">включение ЭДО</a>, <a href="https://saby.ru/help/edo/start/invite">приглашение</a>, <a href="https://link.saby.ru/page/kbase_entity/91bf6730-efb3-431f-9560-26d3180e5b5a?folderId=c52122e9-a572-4327-a816-1cbf5804b0a3">вход через Т-Банк</a></p><p data-svc="korus"><a href="https://doc.esphere.ru/u-courier/module_5_8_3_2.html">Подпись</a>, <a href="https://doc.esphere.ru/u-courier/575_print.html">приглашение</a>, <a href="https://esphere.ru/products/edo/faq/">роуминг</a>. Ручная настройка обмена может занять до 10 рабочих дней.</p></div></details>
+<details><summary>Справка сервиса</summary><div><p data-svc="diadoc"><a href="https://www.diadoc.ru/docs/faq/faq-189">Подключение</a>, <a href="https://www.diadoc.ru/docs/faq/faq-192">приглашение</a>, <a href="https://support.kontur.ru/diadoc/40461-kontragenty_v_rouminge">роуминг</a></p><p data-svc="sbis"><a href="https://saby.ru/help/ep/kep/reg">Подпись</a>, <a href="https://saby.ru/help/edo/start/switch">включение ЭДО</a>, <a href="https://saby.ru/help/edo/start/invite">приглашение</a>, <a href="https://link.saby.ru/page/kbase_entity/91bf6730-efb3-431f-9560-26d3180e5b5a?folderId=c52122e9-a572-4327-a816-1cbf5804b0a3">вход через Т-Банк</a></p><p data-svc="tochka"><a href="https://tochka.com/questions/kak-nachat-rabotu-s-kontragentom/">Приглашение</a>, <a href="https://tochka.com/questions/kak-obmenivatsja-dokumentami-s-kontragentom-esli-on-rabotaet-v-diadoke-sbis-ili-drugom-servise/">роуминг</a></p><p data-svc="korus"><a href="https://doc.esphere.ru/u-courier/module_5_8_3_2.html">Подпись</a>, <a href="https://doc.esphere.ru/u-courier/575_print.html">приглашение</a>, <a href="https://esphere.ru/products/edo/faq/">роуминг</a>. Ручная настройка обмена может занять до 10 рабочих дней.</p></div></details>
 </article>
 
 <article id="p-dokumenty"><h1>Проверьте файлы из задачи</h1><p class="lead">В первые рабочие дни месяца документы сами появятся в вашей рабочей задаче. Заполнять шаблоны не нужно.</p>
 <div class="seg" data-pick="svc"></div>
-<div data-svc="diadoc sbis"><h2>В задаче три файла</h2>
+<div data-svc="diadoc sbis tochka"><h2>В задаче три файла</h2>
 <dl class="st"><dt>ON_NSCHFDOPPR_….xml</dt><dd>Это УПД, он заменяет акт. Его и отправляйте через сервис.</dd><dt>Акт_….pdf</dt><dd>Копия, чтобы проверить глазами. Отправлять не нужно.</dd><dt>Счет_….pdf</dt><dd>Счёт на оплату. Можно отправить как обычный счёт.</dd></dl>
 <div class="note">Не переименовывайте XML. Иначе бухгалтерия не сможет его принять и документ придётся отправлять заново.</div></div>
 <div data-svc="korus"><h2>В задаче два файла</h2>
@@ -209,6 +230,14 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 <li>Внизу появится <span class="k">Подписать</span>. Нажмите её.</li>
 <li>Так же отправьте счёт с типом «Счет (неструктурированный)».</li>
 </ol>
+<ol data-svc="tochka">
+<li>Вставьте токен и откройте <span class="k">Документооборот</span> в интернет-банке Точки.</li>
+<li>Нажмите <span class="k">Загрузить</span> и выберите XML из задачи.</li>
+<li>Проверьте, что сервис показал УПД с номером, датой и суммой.</li>
+<li>Нажмите <span class="k">Подписать</span> → <span class="k">КЭП</span> и выберите сервис заказчика: Диадок.</li>
+<li>Выберите свою подпись, нажмите <span class="k">Подписать</span> и введите PIN, если его спросят.</li>
+</ol>
+<div class="note" data-svc="tochka">Точка не приняла XML или открыла его как обычный файл? Не отправляйте. Напишите своему менеджеру и в чат банка.</div>
 <div class="note" data-svc="diadoc">Диадок спрашивает тип документа или показывает «Неформализованный»? Загружен не тот файл. Вернитесь и выберите XML.</div>
 <div class="note" data-svc="sbis">Видите «нечитаемый файл» или обычное вложение? Начните заново через «Загрузить».</div>
 <div class="note" data-svc="korus">Без галочки «Запросить подпись» бухгалтерия не сможет подписать акт, и его придётся отправлять заново.</div>
@@ -248,25 +277,26 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 </article>
 
 <article id="p-slova"><h1>Словарик</h1>
-<dl class="st"><dt>Токен</dt><dd>USB-носитель, на котором хранится подпись. Обычная флешка не подойдёт.</dd><dt>КЭП, УКЭП, ЭЦП</dt><dd>Так называют электронную подпись, которая вам нужна.</dd><dt>Сертификат</dt><dd>Сведения о подписи: чья она и до какого числа действует.</dd><dt>ЭДО</dt><dd>Сервис, где подписывают и отправляют документы: Диадок, СБИС, СберКорус.</dd><dt>Контрагент</dt><dd>В этом сервисе так называют вашего заказчика.</dd><dt>Роуминг</dt><dd>Обмен документами между разными сервисами.</dd><dt>УПД</dt><dd>Документ, который заменяет акт. Приходит в задачу файлом XML.</dd><dt>КриптоПро</dt><dd>Программа, через которую компьютер работает с подписью.</dd></dl>
+<dl class="st"><dt>Токен</dt><dd>USB-носитель, на котором хранится подпись. Обычная флешка не подойдёт.</dd><dt>КЭП, УКЭП, ЭЦП</dt><dd>Так называют электронную подпись, которая вам нужна.</dd><dt>Сертификат</dt><dd>Сведения о подписи: чья она и до какого числа действует.</dd><dt>ЭДО</dt><dd>Сервис, где подписывают и отправляют документы: Диадок, СБИС, СберКорус, Точка.</dd><dt>Контрагент</dt><dd>В этом сервисе так называют вашего заказчика.</dd><dt>Роуминг</dt><dd>Обмен документами между разными сервисами.</dd><dt>УПД</dt><dd>Документ, который заменяет акт. Приходит в задачу файлом XML.</dd><dt>КриптоПро</dt><dd>Программа, через которую компьютер работает с подписью.</dd></dl>
 </article>
 
 <div class="next" id="next"></div>
-<p class="foot">Цены проверены 8 и 9 ноября 2026 года.</p>
+<p class="foot">Цены проверены 8 и 9 ноября 2026 года, Точка 23 декабря.</p>
 </main></div>
 <script>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const P=[['start','ИП и документы'],['ip','Открыть ИП',1],['podpis','Получить подпись',1],['servis','Выбрать сервис',1],['kompyuter','Настроить компьютер',1],['kabinet','Подключить кабинет',1],['dokumenty','Проверить файлы',2],['otpravka','Подписать и отправить',2],['proverka','Проверить статус',2],['pomosch','Не получается',3],['licenziya','Лицензия КриптоПро',3],['slova','Словарик',3]];
 const G={1:'Один раз',2:'Каждый месяц',3:'Помощь'};
-const O={os:{win:'Windows',mac:'Mac'},svc:{diadoc:'Диадок',sbis:'СБИС (Saby)',korus:'СберКорус'},way:{tbank:'Т-Банк',bank:'Другой банк',fns:'Налоговая'}};
+const O={os:{win:'Windows',mac:'Mac'},svc:{diadoc:'Диадок',sbis:'СБИС (Saby)',korus:'СберКорус',tochka:'Точка'},way:{tbank:'Т-Банк',bank:'Другой банк',fns:'Налоговая'}};
 const L={os:'Ваш компьютер:',svc:'Ваш сервис:',way:'Где получить:'};
 let S={os:/Mac/.test(navigator.platform)?'mac':'win',svc:'diadoc',way:'tbank',done:[]};
 try{S={...S,...JSON.parse(localStorage.getItem('ip-edo')||'{}')}}catch(e){}
 const save=()=>{try{localStorage.setItem('ip-edo',JSON.stringify(S))}catch(e){}};
-const I={ip:'<path d="M4 21V9l8-5 8 5v12zM10 21v-6h4v6"/>',podpis:'<path d="M8 9h8v9a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zM9 9V3h6v6M11 6h0M13 6h0"/>',servis:'<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>',kompyuter:'<path d="M5 5h14v10H5zM2 19h20"/>',kabinet:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/>',dokumenty:'<path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/>',otpravka:'<path d="M21 3 3 11l7 3 3 7zM10 14 21 3"/>',proverka:'<path d="m4 13 5 5L20 6"/>'};
+const I={ip:'<path d="M4 21V9l8-5 8 5v12zM10 21v-6h4v6"/>',podpis:'<path d="M8 9h8v9a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zM9 9V3h6v6M11 6h0M13 6h0"/>',servis:'<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>',kompyuter:'<path d="M5 5h14v10H5zM2 19h20"/>',kabinet:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/>',dokumenty:'<path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/>',otpravka:'<path d="M21 3 3 11l7 3 3 7zM10 14 21 3"/>',proverka:'<path d="m4 13 5 5L20 6"/>',start:'<path d="M4 6h16M4 12h16M4 18h10"/>',pomosch:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h0"/>',licenziya:'<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/>',slova:'<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 8h6"/>'};
 const T={ip:'ИП',podpis:'Подпись',servis:'Сервис',kompyuter:'Настройка',kabinet:'Кабинет',dokumenty:'Файлы',otpravka:'Отправка',proverka:'Статус'};
 $('#road').innerHTML=[1,2].map(g=>`<div><h2>${G[g]}</h2><ul>${P.filter(p=>p[2]===g).map(p=>`<li><a href="#${p[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${I[p[0]]}</svg>${T[p[0]]}</a></li>`).join('')}</ul></div>`).join('');
-$('#cards').innerHTML=[['diadoc','Диадок','860 ₽','50 документов на год'],['sbis','СБИС (Saby)','3 000 ₽','200 документов на год, Москва'],['korus','СберКорус','700 ₽','25 документов на год, без НДС']].map(c=>`<button data-k="svc" data-val="${c[0]}"><b>${c[1]}</b><strong>${c[2]}</strong><span>${c[3]}</span></button>`).join('');
+$$('[data-i]').forEach(s=>s.innerHTML=I[s.dataset.i]);
+$('#cards').innerHTML=[['diadoc','Диадок','860 ₽','50 документов на год'],['sbis','СБИС (Saby)','3 000 ₽','200 документов на год, Москва'],['korus','СберКорус','700 ₽','25 документов на год, без НДС'],['tochka','Точка','3 900 ₽','300 документов на год, нужен счёт в Точке']].map(c=>`<button data-k="svc" data-val="${c[0]}"><b>${c[1]}</b><strong>${c[2]}</strong><span>${c[3]}</span></button>`).join('');
 $$('[data-pick]').forEach(d=>{const k=d.dataset.pick;d.innerHTML=`<span class="lab">${L[k]}</span>`+Object.entries(O[k]).map(([v,t])=>`<button data-k="${k}" data-val="${v}">${t}</button>`).join('')});
 $('#jump').innerHTML=`<option value="start">Начало</option>`+[1,2,3].map(g=>`<optgroup label="${G[g]}">${P.filter(p=>p[2]===g).map(p=>`<option value="${p[0]}">${p[1]}</option>`).join('')}</optgroup>`).join('');
 const cur=()=>{const h=location.hash.slice(1);return P.some(p=>p[0]===h)?h:'start'};
@@ -275,7 +305,7 @@ function draw(){
  P.forEach(q=>$('#p-'+q[0]).hidden=q[0]!==c);
  for(const k in O)$$(`[data-${k}]`).forEach(e=>e.hidden=!e.dataset[k].split(' ').includes(S[k]));
  $$('[data-k]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.k]===b.dataset.val));
- let g=0;$('#menu').innerHTML=P.map(q=>{const h=q[2]&&q[2]!==g?`<p>${G[g=q[2]]}</p>`:'';return h+`<a href="#${q[0]}" class="${q[2]?'':'home'} ${S.done.includes(q[0])?'done':''}" ${q[0]===c?'aria-current="page"':''}>${q[1]}</a>`}).join('');
+ let g=0;$('#menu').innerHTML=P.map(q=>{const h=q[2]&&q[2]!==g?`<p>${G[g=q[2]]}</p>`:'';return h+`<a href="#${q[0]}" class="${q[2]?'':'home'} ${S.done.includes(q[0])?'done':''}" ${q[0]===c?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${I[q[0]]}</svg>${q[1]}</a>`}).join('');
  $('#jump').value=c;
  $('#next').innerHTML=p[2]===1?`<button class="go" id="ok">Готово, дальше: ${n[1].toLowerCase().replace('ип','ИП')}</button><a href="#pomosch">Не получается</a>`:p[2]===2?(n[2]===2?`<a class="go" href="#${n[0]}">Дальше: ${n[1].toLowerCase()}</a>`:'')+`<a href="#pomosch">Не получается</a>`:p[2]?'<a href="#start">В начало</a>':'';
  const ok=$('#ok');if(ok)ok.onclick=()=>{if(!S.done.includes(c))S.done.push(c);save();location.hash=n[0]};
