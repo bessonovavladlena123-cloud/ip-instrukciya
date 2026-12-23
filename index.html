@@ -71,7 +71,7 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 .seg input,.qs input{font:inherit;font-size:16px;min-height:44px;width:180px;max-width:100%;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:8px}.qs label{font-size:14px;color:var(--mut)}.qs input{width:100%;margin-top:4px}.qs input:disabled{opacity:.4}
 .sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:var(--side);color:#fff;border-radius:14px;padding:16px 20px;margin-top:16px}.sum span{display:block;font-size:13.5px;color:#c6c0ec}.sum strong{font-size:21px;white-space:nowrap}
-.rows{display:grid;gap:8px}.rows>div{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;background:var(--soft);border-radius:12px}.rows b{color:var(--acc);font-weight:600}.rows small{display:block;font-size:13px;color:var(--mut)}.rows strong{white-space:nowrap}
+.rows{display:grid;gap:8px}.rows>div{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;background:var(--soft);border-radius:12px}.rows b{color:var(--acc);font-weight:600}.rows small{display:block;font-size:13px;color:var(--mut)}.rows strong{white-space:nowrap}.rows.how>div{grid-template-columns:minmax(0,1fr) auto}.rows .tot{background:var(--side);color:#fff;font-weight:600}.rows .tot small{color:#c6c0ec;font-weight:400}
 .next{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:18px}.next:empty{display:none}
 .foot{font-size:13px;color:var(--mut);margin-top:20px}
 .st{margin:0}.st dt{font-weight:600;margin-top:12px}.st dd{margin:0;color:var(--mut)}
@@ -265,15 +265,15 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <article id="p-nalogi"><h1>Налоги и взносы</h1><p class="lead">ИП платит их сам. Поставьте напоминания в календарь, чтобы не пропустить срок.</p>
 <h2>Что платить</h2>
 <div class="cards three"><div><b>Налог УСН</b><strong>6%</strong><span>со всех поступлений за работу</span></div><div><b>Взносы за себя</b><strong>61 154 ₽</strong><span>за 2027 год. За 2026 год: 57 390 ₽</span></div><div><b>Доплата</b><strong>1%</strong><span>с дохода больше 300 000 ₽ за год</span></div></div>
-<div class="note"><b>Взносы уменьшают налог.</b> Если у вас нет сотрудников, вычитайте их из налога целиком. Это можно делать до того, как вы их заплатили.</div>
+<div class="note"><b>Взносы уменьшают налог.</b> Если у вас нет сотрудников, вычитайте из налога и взносы за себя, и доплату 1%. Это можно делать до того, как вы их заплатили. Одну и ту же сумму дважды вычитать нельзя.</div>
 <h2>Когда платить</h2>
 <div class="cal"><div><b>25 апреля</b><span>Декларация за прошлый год и уведомление за 1 квартал</span></div><div><b>28 апреля</b><span>Налог за прошлый год и за 1 квартал</span></div><div><b>1 июля</b><span>1% с дохода больше 300 000 ₽ за прошлый год</span></div><div><b>25 июля</b><span>Уведомление за полугодие</span></div><div><b>28 июля</b><span>Налог за полугодие</span></div><div><b>25 октября</b><span>Уведомление за 9 месяцев</span></div><div><b>28 октября</b><span>Налог за 9 месяцев</span></div><div><b>28 декабря</b><span>Взносы за себя за текущий год</span></div></div>
 <p>Если срок выпал на выходной, он переносится на ближайший рабочий день.</p>
 <h2>Пример за 1 квартал 2027 года</h2>
-<ol><li>Поступило 110 000 ₽ в месяц, за квартал 330 000 ₽.</li><li>Налог 6%: 19 800 ₽.</li><li>Вычитаем четверть годовых взносов: 15 288 ₽ 50 коп.</li><li>Налог округляем до рубля, к оплате: <b>4 512 ₽.</b> Сами взносы нужно заплатить отдельно до 28 декабря.</li></ol>
+<ol><li>Поступило 110 000 ₽ в месяц, за квартал 330 000 ₽.</li><li>Налог 6%: 19 800 ₽.</li><li>Вычитаем четверть годовых взносов: 15 288 ₽ 50 коп.</li><li>Вычитаем доплату 1%: 330 000 минус 300 000, от этого 1%, получается 300 ₽.</li><li>Налог округляем до рубля, к оплате: <b>4 212 ₽.</b> Сами взносы нужно заплатить отдельно до 28 декабря.</li></ol>
 <details><summary>Что за уведомление и декларация?</summary><div><p>Уведомление сообщает налоговой, какую сумму налога вы платите за квартал. Без него она не поймёт, за что пришли деньги. Для взносов оно не нужно.</p><p>Декларация подаётся один раз в год. И то и другое можно отправить через <a href="https://lkip2.nalog.ru/">личный кабинет ИП</a>.</p></div></details>
 <details><summary>ИП открыто не с начала года</summary><div><p>Взносы платите только за время, пока ИП открыто. Например, ИП открыли 16 марта 2026 года: за год получится 45 510 ₽ 89 коп. вместо 57 390 ₽.</p></div></details>
-<details><summary>Как считать за полугодие и 9 месяцев?</summary><div><p>Берите весь доход с начала года и считайте 6%. Вычтите взносы и налог, который уже заплатили за прошлые кварталы.</p></div></details>
+<details><summary>Как считать за полугодие и 9 месяцев?</summary><div><p>Берите весь доход с начала года и считайте 6%. Вычтите взносы и доплату 1% за это же время и налог, который уже заплатили за прошлые кварталы.</p></div></details>
 <details><summary>Дохода не было. Нужно ли платить?</summary><div><p>Налог нет, взносы за себя да. Декларацию тоже нужно сдать.</p></div></details>
 <div class="note">Сомневаетесь в сумме? Покажите расчёт и выписку из банка бухгалтеру до оплаты.</div>
 <p class="foot">Проверено 23 декабря 2026 года: <a href="https://www.nalog.gov.ru/rn77/taxation/taxes/usn/">сроки налога на сайте ФНС</a>, <a href="https://kontur.ru/elba/spravka/55378-straxovye_vznosy_ip_gajd_po_oplate_i_raschetam">взносы за 2026 год</a>, <a href="https://www.kontur-extern.ru/info/strahovye-vznosy-dlya-organizacij-i-ip">взносы за 2027 год</a>.</p>
@@ -287,8 +287,8 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <div class="seg" id="c-mrow"><label class="lab" for="c-inc">В месяц, ₽:</label><input id="c-inc" inputmode="numeric" autocomplete="off" value="100 000"></div>
 <div class="qs" id="c-qrow"><label for="c-q1">1 квартал, ₽<input id="c-q1" inputmode="numeric" autocomplete="off" value="300 000"></label><label for="c-q2">2 квартал, ₽<input id="c-q2" inputmode="numeric" autocomplete="off" value="300 000"></label><label for="c-q3">3 квартал, ₽<input id="c-q3" inputmode="numeric" autocomplete="off" value="300 000"></label><label for="c-q4">4 квартал, ₽<input id="c-q4" inputmode="numeric" autocomplete="off" value="300 000"></label></div>
 <div id="c-out" aria-live="polite"></div>
-<div class="note">Расчёт примерный. До оплаты сверьте сумму с бухгалтером.</div>
-<details><summary>Как мы считаем</summary><div><p>Налог: 6% с дохода с начала года, минус взносы за себя за это же время, минус налог за прошлые кварталы.</p><p>Взносы за 2026 год: 57 390 ₽, за 2027 год: 61 154 ₽. Если ИП открыли в середине года, считаем только с даты открытия.</p><p>Доплата: 1% с дохода больше 300 000 ₽ за год. При одинаковом доходе месяц открытия считаем целиком.</p></div></details>
+<div class="note">Расчёт примерный. Если что-то не сходится, покажите его бухгалтеру.</div>
+<details><summary>Как мы считаем</summary><div><p>Налог: 6% с дохода с начала года, минус взносы за себя и доплата 1% за это же время, минус налог за прошлые кварталы.</p><p>Взносы за 2026 год: 57 390 ₽, за 2027 год: 61 154 ₽. Если ИП открыли в середине года, считаем только с даты открытия.</p><p>Доплата: 1% с дохода больше 300 000 ₽ за год. При одинаковом доходе месяц открытия считаем целиком.</p></div></details>
 <p class="foot">Введённые суммы никуда не отправляются и не сохраняются. <a href="#nalogi">Подробнее о налогах и взносах</a></p>
 </article>
 
@@ -368,9 +368,9 @@ function taxes(y,q,start){
  const [fix,max]=F[y],sm=start?start.getMonth():0,dim=new Date(y,sm+1,0).getDate(),part=start?(dim-start.getDate()+1)/dim:1;
  const acc=m=>m<=sm?0:fix/12*(part+m-sm-1);
  const kop=x=>Math.round(x*100+1e-6)/100,fixed=kop(acc(12)),pay=[];let cum=0,paid=0,over=0;
- for(let i=0;i<4;i++){cum+=q[i];const due=Math.round(Math.max(0,cum*.06-acc((i+1)*3))+1e-6);const p=Math.max(0,due-paid);if(i===3)over=Math.max(0,paid-due);pay.push(p);paid+=p}
- const extra=kop(Math.min(max,Math.max(0,cum-300000)*.01)),tax=paid-over;
- return{cum,fixed,pay,over,extra,tax,total:kop(tax+fixed+extra)};
+ for(let i=0;i<4;i++){cum+=q[i];const one=Math.min(max,Math.max(0,cum-300000)*.01),due=Math.round(Math.max(0,cum*.06-acc((i+1)*3)-one)+1e-6);const p=Math.max(0,due-paid);if(i===3)over=Math.max(0,paid-due);pay.push(p);paid+=p}
+ const extra=kop(Math.min(max,Math.max(0,cum-300000)*.01)),tax=paid-over,full=kop(cum*.06),left=kop(Math.min(extra,Math.max(0,fixed+extra-full)));
+ return{cum,fixed,pay,over,extra,tax,full,left,used:kop(extra-left),total:kop(tax+fixed+extra)};
 }
 window.ipTaxes=taxes;
 function calc(){
@@ -386,10 +386,11 @@ function calc(){
  [4,7,10].forEach((m,i)=>{if(i*3+2>=sm)rows.push([day(y,m,28),'Налог за '+n[i],r.pay[i],r.pay[i]?'Уведомление до '+day(y,m,25):''])});
  rows.push([day(y,12,28),'Взносы за себя',r.fixed,'Можно платить частями']);
  rows.push([day(y+1,4,28),'Налог за год',r.pay[3],r.over?'Переплата '+fmt(r.over)+', её можно зачесть':'Декларация до '+day(y+1,4,25)]);
- rows.push([day(y+1,7,1),'Доплата 1%',r.extra,'']);
+ rows.push([day(y+1,7,1),'Доплата 1%',r.extra,r.used?'Уже вычли из налога':'']);
  const months=12-sm;
  $('#c-out').innerHTML=`<div class="sum"><div><span>Всего за год</span><strong>${fmt(r.total,1)}</strong></div><div><span>Откладывать в месяц</span><strong>${fmt(Math.ceil(r.total/months))}</strong></div><div><span>Доход за год</span><strong>${fmt(r.cum)}</strong></div></div><h2>Что и когда платить</h2><div class="rows">${rows.map(x=>`<div><b>до ${x[0]}</b><span>${x[1]}${x[3]?`<small>${x[3]}</small>`:''}</span><strong>${x[2]?fmt(x[2],1):'0\u00a0₽'}</strong></div>`).join('')}</div>`
- +(r.extra&&r.tax?`<div class="note">Доплата 1% тоже может уменьшить налог, в этом году или в следующем. Здесь мы её не вычли. Спросите бухгалтера: можно сэкономить до ${fmt(Math.min(r.extra,r.tax),1)}.</div>`:'')
+ +`<h2>Как получился налог за год</h2><div class="rows how"><div><span>6% с дохода ${fmt(r.cum)}</span><strong>${fmt(r.full,1)}</strong></div><div><span>Вычитаем взносы за себя</span><strong>−\u00a0${fmt(r.fixed,1)}</strong></div>${r.used?`<div><span>Вычитаем доплату 1%</span><strong>−\u00a0${fmt(r.used,1)}</strong></div>`:''}<div class="tot"><span>Налог за год${r.tax?'':'<small>Вычеты не меньше налога, платить его не нужно</small>'}</span><strong>${fmt(r.tax)}</strong></div></div>`
+ +(r.extra?`<div class="note">${r.used?`Доплату 1% мы вычли из налога, но заплатить её всё равно нужно. В следующем году второй раз ${r.left?'эту сумму':'её'} не вычитайте.`:''}${r.left?` Из доплаты осталось ${fmt(r.left,1)}: эту часть можно вычесть из налога в следующем году.`:''}</div>`:'')
  +(r.cum>15e6?'<div class="note">При таком доходе может появиться НДС. Обязательно поговорите с бухгалтером.</div>':'');
 }
 for(const k of ['year','open','mode'])$('#c-'+k).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;c[k]=b.dataset.v;const d=$('#c-date');if(k==='year'&&d.value)d.value=c.year+d.value.slice(4);calc()});
