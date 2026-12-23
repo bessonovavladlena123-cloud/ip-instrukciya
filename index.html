@@ -38,6 +38,7 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 .seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .seg button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:none}
 .seg button[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff;font-weight:600}
+.lab{align-self:center;flex:0 0 132px;color:var(--mut);font-size:15px}
 .where{display:grid;gap:10px;margin:16px 0 32px}
 .where a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:64px;padding:12px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:inherit}
 .where a:hover{border-color:var(--acc);background:var(--soft)}
@@ -57,7 +58,7 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 .st{margin:0}.st dt{font-weight:600;margin-top:14px}.st dd{margin:0}
 [hidden]{display:none!important}
 @media(max-width:820px){.wrap{display:block;padding-top:16px}nav{position:static;margin-bottom:28px}nav a,nav p{display:none}#jump{display:block}}
-@media(max-width:560px){.road,.cards{grid-template-columns:minmax(0,1fr)}.road li a{font-size:13px}}
+@media(max-width:560px){.road,.cards{grid-template-columns:minmax(0,1fr)}.road li a{font-size:13px}.lab{flex-basis:100%}}
 </style></head><body>
 <div class="wrap">
 <nav aria-label="Разделы"><select id="jump" aria-label="Перейти к разделу"></select><div id="menu"></div></nav>
@@ -65,6 +66,7 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 
 <article id="p-start"><h1>ИП и документы</h1>
 <p class="lead">Подключиться нужно один раз. Потом каждый месяц отправляете готовые документы из задачи.</p>
+<h2>Какой у вас компьютер?</h2><div class="seg" data-pick="os"></div><p>Покажем шаги для него. Выбор можно поменять в любой момент.</p>
 <h2>Где вы сейчас?</h2>
 <div class="where">
 <a href="#ip"><span><b>ИП ещё нет</b><small>Начните с регистрации, даже если вы самозанятый</small></span><i>→</i></a>
@@ -73,7 +75,6 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 <a href="#dokumenty"><span><b>Всё уже подключено</b><small>Отправьте документы за месяц</small></span><i>→</i></a>
 </div>
 <div class="road" id="road"></div>
-<h2>Какой у вас компьютер?</h2><p>Дальше покажем шаги только для него.</p><div class="seg" data-pick="os"></div>
 </article>
 
 <article id="p-ip"><h1>Откройте ИП</h1><p class="lead">Проще всего через свой банк: он отправит документы в налоговую.</p>
@@ -92,7 +93,7 @@ summary{cursor:pointer;padding:13px 0;font-weight:500}details>div{padding:0 0 16
 
 <article id="p-podpis"><h1>Получите электронную подпись</h1><p class="lead">Это защищённый USB-носитель (токен). С ним вы подписываете акты со своего компьютера.</p>
 <div class="seg" data-pick="way"></div>
-<div class="note" data-os="mac">У вас Mac: до заказа спросите поддержку, подойдёт ли подпись для вашей версии macOS и чипа. Версия указана в меню Apple → «Об этом Mac».</div>
+<div class="note">Если у вас Mac, до заказа спросите поддержку, подойдёт ли подпись для вашей версии macOS и чипа. Версия указана в меню Apple → «Об этом Mac».</div>
 <div data-way="tbank"><ol>
 <li>Дождитесь, когда откроют расчётный счёт ИП.</li>
 <li>Найдите предложение подписи в кабинете или напишите в поддержку. Проверьте цену: в ноябре комплект стоил 5 000 ₽ с токеном и доставкой.</li>
@@ -258,6 +259,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const P=[['start','ИП и документы'],['ip','Открыть ИП',1],['podpis','Получить подпись',1],['servis','Выбрать сервис',1],['kompyuter','Настроить компьютер',1],['kabinet','Подключить кабинет',1],['dokumenty','Проверить файлы',2],['otpravka','Подписать и отправить',2],['proverka','Проверить статус',2],['pomosch','Не получается',3],['licenziya','Лицензия КриптоПро',3],['slova','Словарик',3]];
 const G={1:'Один раз',2:'Каждый месяц',3:'Помощь'};
 const O={os:{win:'Windows',mac:'Mac'},svc:{diadoc:'Диадок',sbis:'СБИС (Saby)',korus:'СберКорус'},way:{tbank:'Т-Банк',bank:'Другой банк',fns:'Налоговая'}};
+const L={os:'Ваш компьютер:',svc:'Ваш сервис:',way:'Где получить:'};
 let S={os:/Mac/.test(navigator.platform)?'mac':'win',svc:'diadoc',way:'tbank',done:[]};
 try{S={...S,...JSON.parse(localStorage.getItem('ip-edo')||'{}')}}catch(e){}
 const save=()=>{try{localStorage.setItem('ip-edo',JSON.stringify(S))}catch(e){}};
@@ -265,7 +267,7 @@ const I={ip:'<path d="M4 21V9l8-5 8 5v12zM10 21v-6h4v6"/>',podpis:'<path d="M8 9
 const T={ip:'ИП',podpis:'Подпись',servis:'Сервис',kompyuter:'Настройка',kabinet:'Кабинет',dokumenty:'Файлы',otpravka:'Отправка',proverka:'Статус'};
 $('#road').innerHTML=[1,2].map(g=>`<div><h2>${G[g]}</h2><ul>${P.filter(p=>p[2]===g).map(p=>`<li><a href="#${p[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${I[p[0]]}</svg>${T[p[0]]}</a></li>`).join('')}</ul></div>`).join('');
 $('#cards').innerHTML=[['diadoc','Диадок','860 ₽','50 документов на год'],['sbis','СБИС (Saby)','3 000 ₽','200 документов на год, Москва'],['korus','СберКорус','700 ₽','25 документов на год, без НДС']].map(c=>`<button data-k="svc" data-val="${c[0]}"><b>${c[1]}</b><strong>${c[2]}</strong><span>${c[3]}</span></button>`).join('');
-$$('[data-pick]').forEach(d=>{const k=d.dataset.pick;d.innerHTML=Object.entries(O[k]).map(([v,t])=>`<button data-k="${k}" data-val="${v}">${t}</button>`).join('')});
+$$('[data-pick]').forEach(d=>{const k=d.dataset.pick;d.innerHTML=`<span class="lab">${L[k]}</span>`+Object.entries(O[k]).map(([v,t])=>`<button data-k="${k}" data-val="${v}">${t}</button>`).join('')});
 $('#jump').innerHTML=`<option value="start">Начало</option>`+[1,2,3].map(g=>`<optgroup label="${G[g]}">${P.filter(p=>p[2]===g).map(p=>`<option value="${p[0]}">${p[1]}</option>`).join('')}</optgroup>`).join('');
 const cur=()=>{const h=location.hash.slice(1);return P.some(p=>p[0]===h)?h:'start'};
 function draw(){
