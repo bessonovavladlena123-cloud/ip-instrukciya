@@ -90,10 +90,11 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <div class="box"><h2>Где вы сейчас?</h2>
 <div class="where">
 <a href="#ip"><svg viewBox="0 0 24 24" data-i="ip" aria-hidden="true"></svg><span><b>ИП ещё нет</b><small>Начните с регистрации</small></span></a>
+<a href="#samozan"><svg viewBox="0 0 24 24" data-i="samozan" aria-hidden="true"></svg><span><b>Я самозанятый</b><small>Как перейти на ИП и УСН</small></span></a>
 <a href="#podpis"><svg viewBox="0 0 24 24" data-i="podpis" aria-hidden="true"></svg><span><b>ИП есть, подписи нет</b><small>Закажите электронную подпись</small></span></a>
 <a href="#servis"><svg viewBox="0 0 24 24" data-i="kompyuter" aria-hidden="true"></svg><span><b>ИП и подпись есть</b><small>Выберите сервис и настройте компьютер</small></span></a>
 <a href="#dokumenty"><svg viewBox="0 0 24 24" data-i="otpravka" aria-hidden="true"></svg><span><b>Всё уже подключено</b><small>Отправьте документы за месяц</small></span></a>
-<a class="wide" href="#nalogi"><svg viewBox="0 0 24 24" data-i="nalogi" aria-hidden="true"></svg><span><b>Пора платить налоги</b><small>Суммы, сроки и калькулятор</small></span></a>
+<a href="#nalogi"><svg viewBox="0 0 24 24" data-i="nalogi" aria-hidden="true"></svg><span><b>Пора платить налоги</b><small>Суммы, сроки и калькулятор</small></span></a>
 </div></div>
 <div class="box"><h2>Какой у вас компьютер?</h2><div class="seg" data-pick="os"></div><p>Покажем шаги для него. Выбор можно поменять в любой момент.</p></div>
 </article>
@@ -102,15 +103,33 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <ol>
 <li>Подайте заявку в своём банке или на <a href="https://service.nalog.ru/gosreg/intro.html?sfrd=21001">сайте налоговой</a>. Приготовьте паспорт, СНИЛС и ИНН.</li>
 <li>Выберите налог <b>УСН «Доходы», 6%</b>. Коды ОКВЭД для ваших услуг подскажет бухгалтер.</li>
-<li>Проверьте, что вместе с заявкой уходит <b>уведомление о переходе на УСН</b>. Сохраните подтверждение.</li>
-<li>Дождитесь регистрации. Обычно это занимает несколько дней.</li>
+<li>Проверьте, что вместе с заявкой уходит <b>уведомление о переходе на УСН</b>. Оно нужно всем, кто открывает ИП: без него налоговая поставит общую систему, где налогов и отчётов больше. Сохраните подтверждение.</li>
+<li>Дождитесь регистрации. Обычно это занимает несколько дней. Сохраните лист записи ЕГРИП: в нём ваш ОГРНИП.</li>
 <li>Откройте расчётный счёт ИП, если банк не открыл его сразу.</li>
 <li>Отправьте бухгалтерии ФИО, ИНН, ОГРНИП и реквизиты счёта. Уточните, с каким юрлицом будет договор.</li>
 </ol>
-<details><summary>Я самозанятый. Нужно сначала сняться с учёта?</summary><div><p>Нет. Если заявка на ИП и уведомление об УСН поданы вместе, УСН действует со дня регистрации. После неё откройте «Мой налог» и проверьте, что вас сняли с учёта.</p><p>Через несколько дней статус всё ещё активен? Само это срабатывает не всегда. Проверьте в <a href="https://lkip2.nalog.ru/">личном кабинете ИП</a>, что УСН принята, и снимитесь с учёта сами в «Моём налоге».</p><p>Уже открыли ИП на самозанятости и хотите перейти на УСН? Смотрите на дату регистрации ИП. Прошло не больше 30 дней: подайте уведомление об УСН, и она будет действовать со дня регистрации. Прошло больше: по своему желанию перейти можно только с 1 января, уведомление подайте заранее. <a href="https://www.consultant.ru/document/cons_doc_LAW_401530/">Разъяснение ФНС</a></p></div></details>
+<div class="note"><b>Вы сейчас самозанятый?</b> Для вас есть <a href="#samozan">отдельная страница</a>.</div>
 <details><summary>Уведомление об УСН не ушло вместе с заявкой</summary><div><p>Его можно подать в течение 30 дней после регистрации. Сделайте это сразу: если опоздать, перейти на УСН получится только со следующего года.</p></div></details>
-<details><summary>ИП уже давно открыто</summary><div><p>На УСН «Доходы»: переходите к подписи. На НПД (самозанятость): согласуйте с бухгалтером дату перехода на УСН.</p></div></details>
+<details><summary>ИП уже давно открыто</summary><div><p>На УСН «Доходы»: переходите к подписи. На самозанятости: откройте <a href="#samozan">«Я самозанятый»</a>.</p></div></details>
 <details><summary>Сколько стоит регистрация?</summary><div><p>При электронной подаче с электронной подписью пошлины нет. На бумаге обычно 800 ₽. <a href="https://www.nalog.gov.ru/rn77/fl/interest/open_business/ip/">Порядок регистрации</a></p></div></details>
+</article>
+
+<article id="p-samozan"><h1>Я самозанятый</h1><p class="lead">Заранее сниматься с учёта не нужно. Сначала откройте ИП.</p>
+<h2>ИП ещё нет</h2>
+<ol>
+<li>Подайте заявку на ИП в своём банке или на <a href="https://service.nalog.ru/gosreg/intro.html?sfrd=21001">сайте налоговой</a>. Приготовьте паспорт, СНИЛС и ИНН.</li>
+<li>Выберите налог <b>УСН «Доходы», 6%</b>. Коды ОКВЭД для ваших услуг подскажет бухгалтер.</li>
+<li>Проверьте, что вместе с заявкой уходит <b>уведомление о переходе на УСН</b>. Сохраните подтверждение.</li>
+<li>Дождитесь регистрации. С этого дня вы на УСН, чеки самозанятого больше не выдавайте. Сохраните лист записи ЕГРИП.</li>
+<li>Через несколько дней откройте «Мой налог». Если вы всё ещё самозанятый, проверьте в <a href="https://lkip2.nalog.ru/">личном кабинете ИП</a>, что УСН принята, и снимитесь сами: <span class="k">Профиль</span> → <span class="k">Сняться с учёта НПД</span></li>
+<li>Откройте расчётный счёт ИП, если банк не открыл его сразу.</li>
+<li>Отправьте бухгалтерии ФИО, ИНН, ОГРНИП и реквизиты счёта. Уточните, с каким юрлицом будет договор.</li>
+</ol>
+<h2>ИП уже есть, но на самозанятости</h2>
+<p>Посмотрите дату регистрации ИП.</p>
+<dl class="st"><dt>Прошло не больше 30 дней</dt><dd>Подайте уведомление об УСН. Она будет действовать со дня регистрации ИП. Потом проверьте «Мой налог», как в шаге 5.</dd><dt>Прошло больше 30 дней</dt><dd>По своему желанию перейти можно только с 1 января. Уведомление подайте заранее, а дату снятия с самозанятости согласуйте с бухгалтером.</dd></dl>
+<div class="note">Уже выдали чек самозанятого после того, как начала действовать УСН? Покажите его бухгалтеру.</div>
+<p class="foot"><a href="https://www.consultant.ru/document/cons_doc_LAW_401530/">Разъяснение ФНС о переходе</a></p>
 </article>
 
 <article id="p-podpis"><h1>Получите электронную подпись</h1><p class="lead">Это защищённый USB-носитель (токен). С ним вы подписываете акты со своего компьютера.</p>
@@ -160,10 +179,11 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 </ol>
 <details data-os="mac"><summary>Моей версии macOS нет в списке</summary><div><p>Отправьте поддержке сервиса версию macOS, чип и модель токена. Попросите ссылки на подходящие программы. Если Mac не поддерживается, понадобится другой компьютер.</p><p data-svc="diadoc">В ноябре список Диадока заканчивался на macOS 14. Для 15 и новее сначала спросите поддержку. <a href="https://support.kontur.ru/diadoc/50567-texnicheskie_trebovaniya">Требования</a>, <a href="https://support.kontur.ru/ca/53348-nastrojka_rabochego_mesta_na_macos">справка для Mac</a></p><p data-svc="sbis"><a href="https://saby.ru/help/ep/workplace">Ручная настройка Saby</a></p><p data-svc="korus"><a href="https://esphere.ru/support/">Поддержка СберКорус</a></p></div></details>
 <details><summary>Подпись не появилась в списке</summary><div><p data-os="win">Откройте «КриптоПро CSP» → «Сервис» → «Просмотреть сертификаты в контейнере» → «Обзор». Выберите свою подпись → «ОК» → «Далее» → «Установить».</p><p data-os="mac">Откройте «Инструменты КриптоПро» → «Контейнеры» → своя подпись → «Установить сертификат». <a href="https://support.kontur.ru/ca/38747-ustanovka_uzhe_vypushhennogo_sertifikata_na_macos">Справка</a></p></div></details>
+<details><summary>КриптоПро уже установлена</summary><div><p>Не удаляйте её. Просто пройдите проверку: сервис добавит то, чего не хватает.</p></div></details>
 <details><summary>КриптоПро просит лицензию</summary><div><p>Не покупайте сразу: она может быть уже встроена в подпись. <a href="#licenziya">Как проверить</a></p></div></details>
 </article>
 
-<article id="p-kabinet"><h1>Подключите кабинет и заказчика</h1><p class="lead">Войдите от своего ИП, оплатите пакет и добавьте юрлицо из договора.</p>
+<article id="p-kabinet"><h1>Подключите кабинет и заказчика</h1><p class="lead">Войдите от своего ИП, оплатите пакет и добавьте юрлицо из договора. Телефон и почту указывайте свои.</p>
 <div class="seg" data-pick="svc"></div>
 <ol data-svc="diadoc">
 <li>Вставьте токен и откройте <a href="https://diadoc.kontur.ru">Диадок</a>. Войдите <span class="k">По сертификату</span>. Если попросят PIN, введите его.</li>
@@ -190,6 +210,7 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <li>Нажмите <span class="k">Отправить приглашение</span> и напишите об этом своему менеджеру или бухгалтерии.</li>
 </ol>
 <div class="note">Готово, когда приглашение принято и заказчик виден в списке. Если юрлиц несколько, добавьте каждое.</div>
+<details data-svc="korus"><summary>Счёт в Сбере? Есть вход через СберБизнес</summary><div><p><span class="k">Документооборот</span> → <span class="k">Документооборот Корус</span> → <span class="k">Сервисы</span> → <span class="k">Электронный документооборот</span>. Если кабинет уже создан через банк, второй не заводите.</p></div></details>
 <details><summary>Нашлось несколько ящиков с одним ИНН</summary><div><p>Не выбирайте наугад. Попросите у бухгалтерии идентификатор нужного ящика.</p></div></details>
 <details><summary>Справка сервиса</summary><div><p data-svc="diadoc"><a href="https://www.diadoc.ru/docs/faq/faq-189">Подключение</a>, <a href="https://www.diadoc.ru/docs/faq/faq-192">приглашение</a>, <a href="https://support.kontur.ru/diadoc/40461-kontragenty_v_rouminge">роуминг</a></p><p data-svc="sbis"><a href="https://saby.ru/help/ep/kep/reg">Подпись</a>, <a href="https://saby.ru/help/edo/start/switch">включение ЭДО</a>, <a href="https://saby.ru/help/edo/start/invite">приглашение</a>, <a href="https://link.saby.ru/page/kbase_entity/91bf6730-efb3-431f-9560-26d3180e5b5a?folderId=c52122e9-a572-4327-a816-1cbf5804b0a3">вход через Т-Банк</a></p><p data-svc="korus"><a href="https://doc.esphere.ru/u-courier/259.html">Подпись</a>, <a href="https://doc.esphere.ru/u-courier/575_print.html">приглашение</a>, <a href="https://esphere.ru/products/edo/faq/">роуминг</a>. Ручная настройка обмена может занять до 10 рабочих дней.</p></div></details>
 </article>
@@ -202,7 +223,7 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <div data-svc="korus"><h2>В задаче два файла</h2>
 <dl class="st"><dt>Акт_….pdf</dt><dd>Отправьте с запросом подписи.</dd><dt>Счет_….pdf</dt><dd>Отправьте так же, но с типом «Счет».</dd></dl></div>
 <h2>Откройте PDF и проверьте</h2>
-<ul><li>Ваши ФИО и реквизиты</li><li>Сумму и дату</li><li>Юрлицо заказчика</li><li>Список работ</li></ul>
+<ul><li>Ваши ФИО, ИНН и банковский счёт</li><li>Сумму, дату и период</li><li>Юрлицо заказчика</li><li>Список работ</li></ul>
 <div class="note">Нашли ошибку? Ничего не отправляйте. Напишите в комментарии к задаче своему менеджеру.</div>
 </article>
 
@@ -257,6 +278,7 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <dl class="st"><dt>Черновик</dt><dd>Документ не ушёл. Откройте его, подпишите и отправьте.</dd><dt>Ожидается подпись или утверждение</dt><dd>Всё правильно, документ у заказчика. Второй раз не отправляйте.</dd><dt>Документооборот завершён, а подписи заказчика нет</dt><dd>УПД или акт ушёл без запроса подписи. Напишите в задачу: его нужно отправить заново. Для счёта такой статус нормальный.</dd><dt>Подписан обеими сторонами</dt><dd>Документ принят.</dd><dt>Отказ или ошибка</dt><dd>Прочитайте причину и напишите в задачу.</dd></dl>
 <div class="note">Статус документа не означает, что деньги пришли. Оплату смотрите в банке.</div>
 <details><summary>Нашли ошибку после отправки</summary><div><p>Напишите в задачу и договоритесь об исправлении или аннулировании. Удаление у себя не отменяет документ.</p></div></details>
+<details><summary>Нужна копия для себя</summary><div><p>Скачайте документ в своём сервисе вместе с подписями. Скриншот его не заменит.</p></div></details>
 <details><summary>Что проверять время от времени</summary><div><p>Срок подписи, остаток и срок пакета, срок лицензии КриптоПро, свои реквизиты. Подпись продлите до конца срока, затем добавьте новую в кабинет сервиса.</p></div></details>
 </article>
 
@@ -305,6 +327,7 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <details><summary>Просит лицензию КриптоПро</summary><div><p><a href="#licenziya">Проверьте, нет ли её уже</a>.</p></div></details>
 <details><summary>Не находится заказчик</summary><div><p>Сверьте ИНН с договором и попросите у бухгалтерии идентификатор ящика.</p></div></details>
 <details><summary>Приглашение не принимают</summary><div><p>Напишите своему менеджеру или бухгалтерии ИНН своего ИП, сервис и юрлицо, которое пригласили.</p></div></details>
+<details><summary>Заказчик долго не подписывает акт</summary><div><p>Напишите в комментарии к задаче. Второй раз акт не отправляйте.</p></div></details>
 <details><summary>Кнопка отправки не работает</summary><div><p>Проверьте токен, срок подписи, заполнены ли все поля и остались ли документы в пакете.</p></div></details>
 <h2>Кому писать</h2>
 <dl class="st"><dt>Подпись, токен, PIN</dt><dd>Туда, где получили подпись</dd><dt>Программы, вход, тариф, отправка</dt><dd>В поддержку своего сервиса</dd><dt>Ошибка в файлах из задачи</dt><dd>В комментарий к задаче, своему менеджеру</dd><dt>Подпись документа со стороны заказчика, оплата</dt><dd>В бухгалтерию заказчика</dd><dt>Непонятно, куда идти</dt><dd>Своему менеджеру</dd></dl>
@@ -317,7 +340,7 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 <li><b>Встроена ли она в подпись?</b><br><span data-os="win">«КриптоПро CSP» → «Сервис» → «Просмотреть сертификаты в контейнере» → «Обзор» → ваша подпись → «Свойства» → «Состав». Ищите строку «Ограниченная лицензия КРИПТО-ПРО». Это не пробный период.</span><span data-os="mac">Вставьте токен и откройте <a href="https://help.kontur.ru/">диагностику Контура</a> → «Информация о проверке» → «Сертификаты». Значок КриптоПро рядом с вашим ФИО означает, что лицензия встроена.</span></li>
 <li><b>Активна ли она на компьютере?</b><br><span data-os="win">«КриптоПро CSP» → «Общие» → «Срок действия».</span><span data-os="mac">«Инструменты КриптоПро» → «Общее».</span> Проверьте, что это не пробный период.</li>
 <li><b>Подпись выдала налоговая?</b><br>Посмотрите в сертификате поле «Кем выдан». Если там УЦ ФНС России, программа для этой подписи <a href="https://www.nalog.gov.ru/rn77/related_activities/ucfns/freesoftware/">бесплатна</a>.</li>
-<li><b>Ничего не подошло?</b><br>Спросите там, где получили подпись, входит ли лицензия в комплект. Если нет, <a href="https://support.kontur.ru/ca/38783-vvod_licenzii_kriptopro">купите и введите номер</a>. Нужна лицензия на рабочее место: 1 850 ₽ на год или 3 700 ₽ бессрочно без НДС, по <a href="https://cryptopro.ru/sites/default/files/docs/price.pdf">прайсу от 02.10.2026</a>.</li>
+<li><b>Ничего не подошло?</b><br>Спросите там, где получили подпись, входит ли лицензия в комплект. Если нет, <a href="https://support.kontur.ru/ca/38783-vvod_licenzii_kriptopro">купите и введите номер</a>. <span data-os="win">Куда вводить: «КриптоПро CSP» → «Общие» → «Ввод лицензии».</span><span data-os="mac">Куда вводить: «Инструменты КриптоПро» → «Общее» → «Ввести лицензию для меня».</span> Нужна лицензия на рабочее место: 1 850 ₽ на год или 3 700 ₽ бессрочно без НДС, по <a href="https://cryptopro.ru/sites/default/files/docs/price.pdf">прайсу от 02.10.2026</a>.</li>
 </ol>
 <div class="note">Лицензия есть, но ошибка осталась? Дело в настройке. Отправьте результат диагностики в поддержку.</div>
 </article>
@@ -331,7 +354,7 @@ details>div{padding:0 16px 12px}details p{margin:0 0 8px}
 </main></div>
 <script>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const P=[['start','ИП и документы'],['ip','Открыть ИП',1],['podpis','Получить подпись',1],['servis','Выбрать сервис',1],['kompyuter','Настроить компьютер',1],['kabinet','Подключить кабинет',1],['dokumenty','Проверить файлы',2],['otpravka','Подписать и отправить',2],['proverka','Проверить статус',2],['nalogi','Налоги и взносы',4],['kalkulyator','Калькулятор',4],['oplata','Как и куда платить',4],['pomosch','Не получается',3],['licenziya','Лицензия КриптоПро',3],['slova','Словарик',3]];
+const P=[['start','ИП и документы'],['ip','Открыть ИП',1],['samozan','Я самозанятый',1],['podpis','Получить подпись',1],['servis','Выбрать сервис',1],['kompyuter','Настроить компьютер',1],['kabinet','Подключить кабинет',1],['dokumenty','Проверить файлы',2],['otpravka','Подписать и отправить',2],['proverka','Проверить статус',2],['nalogi','Налоги и взносы',4],['kalkulyator','Калькулятор',4],['oplata','Как и куда платить',4],['pomosch','Не получается',3],['licenziya','Лицензия КриптоПро',3],['slova','Словарик',3]];
 const G={1:'Один раз',2:'Каждый месяц',3:'Помощь',4:'По календарю'};
 const O={os:{win:'Windows',mac:'Mac'},svc:{diadoc:'Диадок',sbis:'СБИС (Saby)',korus:'СберКорус'},way:{tbank:'Т-Банк',bank:'Другой банк',fns:'Налоговая'}};
 const L={os:'Ваш компьютер:',svc:'Ваш сервис:',way:'Где получить:'};
@@ -339,23 +362,23 @@ let S={os:/Mac/.test(navigator.platform)?'mac':'win',svc:'diadoc',way:'tbank',do
 try{S={...S,...JSON.parse(localStorage.getItem('ip-edo')||'{}')}}catch(e){}
 if(!O.svc[S.svc])S.svc='diadoc';
 const save=()=>{try{localStorage.setItem('ip-edo',JSON.stringify(S))}catch(e){}};
-const I={ip:'<path d="M4 21V9l8-5 8 5v12zM10 21v-6h4v6"/>',podpis:'<path d="M8 9h8v9a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zM9 9V3h6v6M11 6h0M13 6h0"/>',servis:'<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>',kompyuter:'<path d="M5 5h14v10H5zM2 19h20"/>',kabinet:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/>',dokumenty:'<path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/>',otpravka:'<path d="M21 3 3 11l7 3 3 7zM10 14 21 3"/>',proverka:'<path d="m4 13 5 5L20 6"/>',nalogi:'<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M9 15h6"/>',oplata:'<path d="M3 6h18v12H3zM3 10h18M7 15h4"/>',kalkulyator:'<path d="M6 3h12v18H6zM9 7h6M9 12h0M12 12h0M15 12h0M9 16h0M12 16h0M15 16h0"/>',start:'<path d="M4 6h16M4 12h16M4 18h10"/>',pomosch:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h0"/>',licenziya:'<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/>',slova:'<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 8h6"/>'};
+const I={samozan:'<circle cx="9" cy="7" r="4"/><path d="M2 20c0-5 3-7 7-7M13 17h8M18 14l3 3-3 3"/>',ip:'<path d="M4 21V9l8-5 8 5v12zM10 21v-6h4v6"/>',podpis:'<path d="M8 9h8v9a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zM9 9V3h6v6M11 6h0M13 6h0"/>',servis:'<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>',kompyuter:'<path d="M5 5h14v10H5zM2 19h20"/>',kabinet:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/>',dokumenty:'<path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/>',otpravka:'<path d="M21 3 3 11l7 3 3 7zM10 14 21 3"/>',proverka:'<path d="m4 13 5 5L20 6"/>',nalogi:'<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M9 15h6"/>',oplata:'<path d="M3 6h18v12H3zM3 10h18M7 15h4"/>',kalkulyator:'<path d="M6 3h12v18H6zM9 7h6M9 12h0M12 12h0M15 12h0M9 16h0M12 16h0M15 16h0"/>',start:'<path d="M4 6h16M4 12h16M4 18h10"/>',pomosch:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h0"/>',licenziya:'<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/>',slova:'<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 8h6"/>'};
 const T={ip:'ИП',podpis:'Подпись',servis:'Сервис',kompyuter:'Настройка',kabinet:'Кабинет',dokumenty:'Файлы',otpravka:'Отправка',proverka:'Статус'};
-$('#road').innerHTML=[1,2].map(g=>`<div><h2>${G[g]}</h2><ul>${P.filter(p=>p[2]===g).map(p=>`<li><a href="#${p[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${I[p[0]]}</svg>${T[p[0]]}</a></li>`).join('')}</ul></div>`).join('');
+$('#road').innerHTML=[1,2].map(g=>`<div><h2>${G[g]}</h2><ul>${P.filter(p=>p[2]===g&&T[p[0]]).map(p=>`<li><a href="#${p[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${I[p[0]]}</svg>${T[p[0]]}</a></li>`).join('')}</ul></div>`).join('');
 $$('[data-i]').forEach(s=>s.innerHTML=I[s.dataset.i]);
 $('#cards').innerHTML=[['diadoc','Диадок','860 ₽','50 документов на год'],['sbis','СБИС (Saby)','3 000 ₽','200 документов на год, Москва'],['korus','СберКорус','700 ₽','25 документов на год, без НДС']].map(c=>`<button data-k="svc" data-val="${c[0]}"><b>${c[1]}</b><strong>${c[2]}</strong><span>${c[3]}</span></button>`).join('');
 $$('[data-pick]').forEach(d=>{const k=d.dataset.pick;d.innerHTML=`<span class="lab">${L[k]}</span>`+Object.entries(O[k]).map(([v,t])=>`<button data-k="${k}" data-val="${v}">${t}</button>`).join('')});
 $('#jump').innerHTML=`<option value="start">Начало</option>`+[1,2,4,3].map(g=>`<optgroup label="${G[g]}">${P.filter(p=>p[2]===g).map(p=>`<option value="${p[0]}">${p[1]}</option>`).join('')}</optgroup>`).join('');
 const cur=()=>{const h=location.hash.slice(1);return P.some(p=>p[0]===h)?h:'start'};
 function draw(){
- const c=cur(),i=P.findIndex(p=>p[0]===c),p=P[i],n=P[i+1];
+ const c=cur(),i=P.findIndex(p=>p[0]===c),p=P[i],n=P[i+(c==='ip'?2:1)];
  P.forEach(q=>$('#p-'+q[0]).hidden=q[0]!==c);
  for(const k in O)$$(`[data-${k}]`).forEach(e=>e.hidden=!e.dataset[k].split(' ').includes(S[k]));
  $$('[data-k]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.k]===b.dataset.val));
  let g=0;$('#menu').innerHTML=P.map(q=>{const h=q[2]&&q[2]!==g?`<p>${G[g=q[2]]}</p>`:'';return h+`<a href="#${q[0]}" class="${q[2]?'':'home'} ${S.done.includes(q[0])?'done':''}" ${q[0]===c?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${I[q[0]]}</svg>${q[1]}</a>`}).join('');
  $('#jump').value=c;$('#prices').hidden=!['podpis','servis','licenziya'].includes(c);
  $('#next').innerHTML=p[2]===1?`<button class="go" id="ok">Готово, дальше: ${n[1].toLowerCase().replace('ип','ИП')}</button><a href="#pomosch">Не получается</a>`:p[2]===2?(n[2]===2?`<a class="go" href="#${n[0]}">Дальше: ${n[1].toLowerCase()}</a>`:'<a class="go" href="#start">В начало</a>')+`<a href="#pomosch">Не получается</a>`:p[2]===4&&n&&n[2]===4?`<a class="go" href="#${n[0]}">Дальше: ${n[1].toLowerCase()}</a>`:p[2]?'<a href="#start">В начало</a>':'';
- const ok=$('#ok');if(ok)ok.onclick=()=>{if(!S.done.includes(c))S.done.push(c);save();location.hash=n[0]};
+ const ok=$('#ok');if(ok)ok.onclick=()=>{for(const d of c==='samozan'?['ip',c]:[c])if(!S.done.includes(d))S.done.push(d);save();location.hash=n[0]};
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){S[b.dataset.k]=b.dataset.val;save();draw()}});
 $('#jump').onchange=e=>location.hash=e.target.value;
